@@ -13,7 +13,7 @@ cd lrte; TAR_DIR=sources ./download.sh
 This step will download all the required source packages(to build
 LRTE) into ```sources``` directory.
 
-### 3. Build LRTE && CrossTool
+### 3. Build LRTE & CrossTool
 
 #### 3.1 Build using docker.
 
